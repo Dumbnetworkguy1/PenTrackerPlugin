@@ -1,0 +1,16 @@
+name: PenTrackerPlugin
+version: 1.0.0
+main: com.yourname.pentracker.PenTrackerPlugin
+api-version: '1.21'
+author: OpenAI
+commands:
+  pentracker:
+    description: PenTracker main command
+    usage: /pentracker
+    aliases: [pt]
+  v:
+    description: Opens a vault by number through the existing vault plugin command
+    usage: /v <number>
+permissions:
+  pentracker.use:
+    default: true

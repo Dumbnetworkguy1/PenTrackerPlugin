@@ -1,0 +1,14 @@
+afk:
+  enabled: true
+  threshold-seconds: 600
+  dispatch-command: 'afk'
+
+actionbar:
+  enabled: false
+  interval-ticks: 40
+
+vaults:
+  max-vault: 11
+
+messages:
+  prefix: '&8[&dPenTracker&8] &7'
